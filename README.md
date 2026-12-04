@@ -48,7 +48,7 @@ into a real PDF whose bytes start with the `%PDF` magic.
 - `charly.yml` — the `typst:` candy entity (the `TYPST_VERSION` var, the
   `download:`/extract `plan:` step, the `check:` assertions) and the embedded
   `typst-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
